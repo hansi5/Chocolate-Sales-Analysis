@@ -1,4 +1,4 @@
-# Chocolate Sales Dashboard (Tableau)
+# Chocolate Sales Analysis (Tableau)
 
 ## Project Overview
 This project analyzes chocolate sales data (**Jan–Aug 2022**) using **Tableau**.  
